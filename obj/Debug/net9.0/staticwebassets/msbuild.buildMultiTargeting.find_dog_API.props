@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\find_dog_API.props" />
+</Project>
